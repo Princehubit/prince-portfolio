@@ -1,0 +1,221 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  color: #1d1d1f;
+  line-height: 1.7;
+}
+
+/* 🌙 Dark Mode */
+body.dark {
+  background: #000;
+  color: #f5f5f7;
+}
+
+/* Main Container */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid #e5e5e7;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+body.dark .navbar {
+  background: rgba(0,0,0,0.8);
+  border-bottom: 1px solid #333;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit;
+  margin-left: 28px;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+nav a:hover {
+  opacity: 1;
+}
+
+.theme-btn {
+  margin-left: 25px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: transparent;
+  cursor: pointer;
+}
+
+body.dark .theme-btn {
+  border: 1px solid #555;
+  color: white;
+}
+
+/* Hero */
+.hero {
+  padding: 140px 0 120px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #6e6e73;
+  margin-bottom: 12px;
+}
+
+body.dark .hero p {
+  color: #aaa;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 32px;
+  background: #0071e3;
+  color: white;
+  text-decoration: none;
+  border-radius: 40px;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #005bb5;
+}
+
+/* Sections */
+.section {
+  padding: 100px 0;
+}
+
+.section .container {
+  max-width: 800px;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 32px;
+}
+
+/* Alternate Section */
+.alt {
+  background: #f5f5f7;
+}
+
+body.dark .alt {
+  background: #111;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 35px;
+  border-radius: 22px;
+  border: 1px solid #e5e5e7;
+}
+
+body.dark .card {
+  background: #111;
+  border: 1px solid #333;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+}
+
+.card p {
+  margin-bottom: 12px;
+}
+
+.card span {
+  font-size: 13px;
+  color: #86868b;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Contact Section Centered */
+#contact .container {
+  text-align: center;
+}
+
+#contact p {
+  margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 35px 0;
+  border-top: 1px solid #e5e5e7;
+  margin-top: 40px;
+}
+
+body.dark footer {
+  border-top: 1px solid #333;
+}
+
+/* Reveal Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
